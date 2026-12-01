@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from "react";
-import { Terminal } from "xterm";
-import "xterm/css/xterm.css";
+import { Terminal } from "@xterm/xterm";
+import "@xterm/xterm/css/xterm.css";
 
 import socketio from "socket.io-client";
 import { SOCKET_URL } from "../config";
